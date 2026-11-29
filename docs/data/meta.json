@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T02:30:25.731150+08:00",
+  "generated_at": "2026-11-29T18:58:37.715420+08:00",
   "today": "2026-11-29",
   "repository": "raydeng3099-ux/wool-gathering",
-  "total": 147,
+  "total": 162,
   "by_category": {
     "ai": {
       "total": 45,
@@ -23,8 +23,8 @@
       "ended": 0
     },
     "games": {
-      "total": 42,
-      "active": 40,
+      "total": 56,
+      "active": 54,
       "upcoming": 2,
       "ended": 0
     },
@@ -47,8 +47,8 @@
       "ended": 0
     },
     "game-discount": {
-      "total": 13,
-      "active": 13,
+      "total": 14,
+      "active": 14,
       "upcoming": 0,
       "ended": 0
     }
