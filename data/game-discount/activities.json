@@ -252,5 +252,24 @@
     "discovered_at": "2026-11-23T00:00:00.000000+08:00",
     "last_seen": "2026-11-23",
     "status": "active"
+  },
+  {
+    "id": "lv-22-11-28-steam-213-3-11-28-967163993b",
+    "title": "米迪拉\n\nLv.22\n【11.28】Steam发大力！凌晨迎来一波折扣。213款佳作！最低3元\n【11.28】Steam发大力！凌晨迎来一波折扣。213款佳作！最低3元又是愉快的周末了，Steam黑色",
+    "category": "game-discount",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/197948063",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/197948063",
+    "start_date": "2026-11-29",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | game-discount",
+    "tags": [
+      "小黑盒",
+      "game-discount"
+    ],
+    "discovered_at": "2026-11-29T00:00:00.000000+08:00",
+    "last_seen": "2026-11-29",
+    "status": "active"
   }
 ]
