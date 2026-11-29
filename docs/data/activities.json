@@ -17,9 +17,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "racknerd-vps-9dd1f327e1",
@@ -39,9 +39,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "koofr-10gb-webdav-rclone-1tb-1-8966cd16c2",
@@ -61,9 +61,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "parallels-desktop-27-249-mac-5e062cc31a",
@@ -83,9 +83,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "racknerd-2026-15-98-vps-2026-1-7d5d343632",
@@ -105,9 +105,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "cloud_21e1f5e207cc",
@@ -127,9 +127,9 @@
     "discovered_at": "2026-10-19T11:37:08.835788+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_b9088095b507",
@@ -149,9 +149,9 @@
     "discovered_at": "2026-10-19T11:37:12.559443+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_e75f23a2006f",
@@ -171,9 +171,9 @@
     "discovered_at": "2026-10-19T13:16:14.748266+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_4d4fd319df26",
@@ -193,9 +193,9 @@
     "discovered_at": "2026-10-19T13:16:15.804000+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_3dfb1407dfbe",
@@ -215,9 +215,9 @@
     "discovered_at": "2026-10-19T13:16:18.485054+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_5cfd79b201c8",
@@ -237,9 +237,9 @@
     "discovered_at": "2026-10-19T13:16:22.768559+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_8ff1ec8d1772",
@@ -259,9 +259,9 @@
     "discovered_at": "2026-10-19T16:30:00+08:00",
     "last_seen": "2026-11-25",
     "requirements": [],
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_a6638bd2c0cc",
@@ -281,9 +281,9 @@
     "discovered_at": "2026-10-19T16:46:02.531627+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_4b7a798bd85e",
@@ -303,9 +303,9 @@
     "discovered_at": "2026-10-19T16:46:04.603884+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_8a5fcce5d067",
@@ -325,9 +325,9 @@
     "discovered_at": "2026-10-19T16:46:06.353735+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "cloud_e9c81e3c3f4a",
@@ -347,9 +347,9 @@
     "discovered_at": "2026-10-19T16:46:07.791323+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 61.8,
+    "progress_pct": 63.2,
     "total_days": 68,
-    "days_left": 26
+    "days_left": 25
   },
   {
     "id": "ai-agent-5cecfcac",
@@ -371,9 +371,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-190f2c96",
@@ -394,9 +394,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-4c4a355f",
@@ -417,9 +417,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-cee2957f",
@@ -441,9 +441,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-b1a16b4d",
@@ -464,9 +464,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-43916e68",
@@ -486,9 +486,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-183e2d4d",
@@ -509,9 +509,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-bfdfe2d9",
@@ -533,9 +533,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-6013aa86",
@@ -557,9 +557,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 56.8,
+    "progress_pct": 58.1,
     "total_days": 74,
-    "days_left": 32
+    "days_left": 31
   },
   {
     "id": "ai-agent-cefaaa69",
@@ -580,9 +580,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 9.6,
+    "progress_pct": 9.8,
     "total_days": 439,
-    "days_left": 397
+    "days_left": 396
   },
   {
     "id": "ai-agent-1a83eebb",
@@ -604,9 +604,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 9.6,
+    "progress_pct": 9.8,
     "total_days": 439,
-    "days_left": 397
+    "days_left": 396
   },
   {
     "id": "ai-agent-e66621c6",
@@ -627,9 +627,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 9.6,
+    "progress_pct": 9.8,
     "total_days": 439,
-    "days_left": 397
+    "days_left": 396
   },
   {
     "id": "ai-agent-a983e290",
@@ -650,9 +650,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 9.6,
+    "progress_pct": 9.8,
     "total_days": 439,
-    "days_left": 397
+    "days_left": 396
   },
   {
     "id": "ai-agent-fac0be86",
@@ -673,9 +673,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 9.6,
+    "progress_pct": 9.8,
     "total_days": 439,
-    "days_left": 397
+    "days_left": 396
   },
   {
     "id": "ai-agent-af3a32c5",
@@ -697,9 +697,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 9.6,
+    "progress_pct": 9.8,
     "total_days": 439,
-    "days_left": 397
+    "days_left": 396
   },
   {
     "id": "zzzzzzzzzbv-lv-12-deepseek-qq-82106f31ac",
@@ -1712,9 +1712,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "cdk-zooproxy-ai-ip-11548d92ab",
@@ -1734,9 +1734,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "ssl-e9c55a67fb",
@@ -1756,9 +1756,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "proxy001-5-500gb-e6c35c4e3b",
@@ -1778,9 +1778,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "lv-18-gta6-gta5-gta6-gta5-13-05cbe9d41a",
@@ -1871,402 +1871,6 @@
     "days_left": null
   },
   {
-    "id": "epic-game-store-mark-of-the-d-e0945a8fac",
-    "title": "[Epic Game Store] Mark of the Deep（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/mark-of-the-deep/info/",
-    "claim_url": "https://isthereanydeal.com/game/mark-of-the-deep/info/",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Game Store 100% off 限免: Mark of the Deep",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-fih-c68b197145",
-    "title": "[itch.io] Fih（限免）",
-    "category": "games",
-    "source_url": "https://polycube2.itch.io/fih",
-    "claim_url": "https://polycube2.itch.io/fih",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Fih",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-kenzu-a212b698d5",
-    "title": "[itch.io] Kenzu（限免）",
-    "category": "games",
-    "source_url": "https://lambdaforge.itch.io/kenzu",
-    "claim_url": "https://lambdaforge.itch.io/kenzu",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Kenzu",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-a-mirrors-curse-sfw-69288b7b47",
-    "title": "[itch.io] A Mirrors Curse Sfw（限免）",
-    "category": "games",
-    "source_url": "https://amaty.itch.io/a-mirrors-curse-sfw",
-    "claim_url": "https://amaty.itch.io/a-mirrors-curse-sfw",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: A Mirrors Curse Sfw",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-dont-look-back-a91f51286c",
-    "title": "[itch.io] Dont Look Back（限免）",
-    "category": "games",
-    "source_url": "https://ash-ashtroom.itch.io/dont-look-back",
-    "claim_url": "https://ash-ashtroom.itch.io/dont-look-back",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Dont Look Back",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-trees-hate-you-53b97d6bcc",
-    "title": "[itch.io] Trees Hate You（限免）",
-    "category": "games",
-    "source_url": "https://tykenn.itch.io/trees-hate-you",
-    "claim_url": "https://tykenn.itch.io/trees-hate-you",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Trees Hate You",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-funerama-73a550aeda",
-    "title": "[itch.io] Funerama（限免）",
-    "category": "games",
-    "source_url": "https://thibault-rivera.itch.io/funerama",
-    "claim_url": "https://thibault-rivera.itch.io/funerama",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Funerama",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-suzy-says-ad61f9f8e6",
-    "title": "[itch.io] Suzy Says（限免）",
-    "category": "games",
-    "source_url": "https://moonbit.itch.io/suzy-says",
-    "claim_url": "https://moonbit.itch.io/suzy-says",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Suzy Says",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-ambermoon-a113984561",
-    "title": "[itch.io] Ambermoon（限免）",
-    "category": "games",
-    "source_url": "https://pyrdacor.itch.io/ambermoon",
-    "claim_url": "https://pyrdacor.itch.io/ambermoon",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Ambermoon",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-dead-sight-297767dc7d",
-    "title": "[itch.io] Dead Sight（限免）",
-    "category": "games",
-    "source_url": "https://siactro.itch.io/dead-sight",
-    "claim_url": "https://siactro.itch.io/dead-sight",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Dead Sight",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-prescriptionlove-f0cf512674",
-    "title": "[itch.io] Prescriptionlove（限免）",
-    "category": "games",
-    "source_url": "https://livingslime.itch.io/prescriptionlove",
-    "claim_url": "https://livingslime.itch.io/prescriptionlove",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Prescriptionlove",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-landsword-e27d75ad67",
-    "title": "[itch.io] Landsword（限免）",
-    "category": "games",
-    "source_url": "https://mezzaninesoftware.itch.io/landsword",
-    "claim_url": "https://mezzaninesoftware.itch.io/landsword",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Landsword",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-dummy-warfare-6ba4630f2c",
-    "title": "[itch.io] Dummy Warfare（限免）",
-    "category": "games",
-    "source_url": "https://gufugu.itch.io/dummy-warfare",
-    "claim_url": "https://gufugu.itch.io/dummy-warfare",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Dummy Warfare",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-prehistoric-relations-8314512a6e",
-    "title": "[itch.io] Prehistoric Relations Vn（限免）",
-    "category": "games",
-    "source_url": "https://pr-crew.itch.io/prehistoric-relations-vn",
-    "claim_url": "https://pr-crew.itch.io/prehistoric-relations-vn",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Prehistoric Relations Vn",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-traveloot-25ec15272d",
-    "title": "[itch.io] Traveloot（限免）",
-    "category": "games",
-    "source_url": "https://fluffy-lotus.itch.io/traveloot",
-    "claim_url": "https://fluffy-lotus.itch.io/traveloot",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Traveloot",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-looking-for-you-172c2a4d5d",
-    "title": "[itch.io] Looking For You（限免）",
-    "category": "games",
-    "source_url": "https://mir-visual.itch.io/looking-for-you",
-    "claim_url": "https://mir-visual.itch.io/looking-for-you",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Looking For You",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-insomnia-jeff-the-kil-2316c41c66",
-    "title": "[itch.io] Insomnia Jeff The Killer（限免）",
-    "category": "games",
-    "source_url": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
-    "claim_url": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Insomnia Jeff The Killer",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-dead-plate-dcc5fb13d8",
-    "title": "[itch.io] Dead Plate（限免）",
-    "category": "games",
-    "source_url": "https://racheldrawsthis.itch.io/dead-plate",
-    "claim_url": "https://racheldrawsthis.itch.io/dead-plate",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Dead Plate",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
     "id": "itch-io-of-the-world-ef2f62bda3",
     "title": "[itch.io] Of The World（限免）",
     "category": "games",
@@ -2284,9 +1888,9 @@
     "discovered_at": "2026-11-23",
     "last_seen": "2026-11-23",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-escaped-chasm-bfbb1fb3fd",
@@ -2306,9 +1910,9 @@
     "discovered_at": "2026-11-23",
     "last_seen": "2026-11-23",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-dwellers-empty-path-c1e4b6663b",
@@ -2328,9 +1932,9 @@
     "discovered_at": "2026-11-23",
     "last_seen": "2026-11-23",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-hiwhi-6d78b6e5ca",
@@ -2350,9 +1954,9 @@
     "discovered_at": "2026-11-23",
     "last_seen": "2026-11-23",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "epic-luftrausers-3305b04d0f",
@@ -2369,9 +1973,9 @@
     "discovered_at": "2026-11-24T13:18:45.211656+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 60.0,
+    "progress_pct": 80.0,
     "total_days": 5,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-demonheart-341e5f5265",
@@ -2391,9 +1995,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-redo-56a042d273",
@@ -2413,9 +2017,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-swaggerfall-18184e8461",
@@ -2435,9 +2039,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-bamm-1ef4f5b808",
@@ -2457,9 +2061,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-amap-473c5593b8",
@@ -2479,9 +2083,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-family-secrets-1-empt-db333b3921",
@@ -2501,9 +2105,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-demonheart-hunters-fd7a28f2b8",
@@ -2523,9 +2127,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-iso2004-chapter1-b7a233ef02",
@@ -2545,9 +2149,9 @@
     "discovered_at": "2026-11-25",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "epic-rpg-c1ff81e3f3",
@@ -2564,9 +2168,9 @@
     "discovered_at": "2026-11-24T13:18:45.211565+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "epic-game-store-bread-fred-5734a727d4",
@@ -2586,9 +2190,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-kick-the-pinata-8926f71111",
@@ -2608,9 +2212,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-hamburger-hill-c71b8cbdfd",
@@ -2630,9 +2234,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-repurpose-ab34aa7eff",
@@ -2652,9 +2256,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-riftborne-3cc4d95136",
@@ -2674,9 +2278,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-doe-44c99e8ab9",
@@ -2696,9 +2300,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-pieces-of-me-d72a5d723b",
@@ -2718,9 +2322,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-hypnospace-outlaw-4721145d35",
@@ -2740,9 +2344,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-prerolled-b70aad0c31",
@@ -2762,9 +2366,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-solitomb-571db9048f",
@@ -2784,9 +2388,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-detective-beebo-night-2e9ec3f1f7",
@@ -2806,9 +2410,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-1001-vies-d6616142a0",
@@ -2828,9 +2432,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-arcade-spirits-the-ne-c1337026de",
@@ -2850,9 +2454,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-mesmalie-e975f8b97e",
@@ -2872,9 +2476,9 @@
     "discovered_at": "2026-11-29",
     "last_seen": "2026-11-29",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "epic-terrascape-f2be507133",
@@ -2891,9 +2495,9 @@
     "discovered_at": "2026-11-15T11:43:20.180279+08:00",
     "last_seen": "2026-11-25",
     "status": "active",
-    "progress_pct": 29.0,
+    "progress_pct": 32.3,
     "total_days": 31,
-    "days_left": 22
+    "days_left": 21
   },
   {
     "id": "bug-lv-10-steam-steam-steam-10-fde4953f58",
@@ -3067,7 +2671,7 @@
     "status": "upcoming",
     "progress_pct": 0,
     "total_days": 29,
-    "days_left": 39
+    "days_left": 38
   },
   {
     "id": "epic-bread-and-fred-288ff839ce",
@@ -3086,7 +2690,7 @@
     "status": "upcoming",
     "progress_pct": 0,
     "total_days": 29,
-    "days_left": 39
+    "days_left": 38
   },
   {
     "id": "lv-17-10-27-68-galgame-4f626db50b",
