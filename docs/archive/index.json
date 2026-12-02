@@ -8323,5 +8323,271 @@
     "discovered_at": "2026-11-24T13:18:45.211656+08:00",
     "last_seen": "2026-11-25",
     "status": "ended"
+  },
+  {
+    "id": "koofr-10gb-webdav-rclone-1tb-1-8966cd16c2",
+    "title": "Koofr 云存储：免费 10GB 空间，支持 WebDAV、Rclone｜终身订阅 1TB 特价129.9美元【再次】",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/koofr-1tb/",
+    "claim_url": "https://www.appinn.com/koofr-1tb/",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "parallels-desktop-27-249-mac-5e062cc31a",
+    "title": "Parallels Desktop 27 最新优惠，黑五史低 249元/年，：在 Mac 上运行多个操作系统",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/parallels-desktop-27/",
+    "claim_url": "https://www.appinn.com/parallels-desktop-27/",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "cdk-35969ad4c5",
+    "title": "实测天花板！日本原生家宽节点，用过就回不去了（附 CDK 福利）",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1259712",
+    "claim_url": "https://www.v2ex.com/t/1259712",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "cdk-zooproxy-ai-ip-11548d92ab",
+    "title": "[福利 CDK] Zooproxy 上新美国 AI 优化渠道 IP，赠送动态住宅测试流量",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1259670",
+    "claim_url": "https://www.v2ex.com/t/1259670",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "ssl-e9c55a67fb",
+    "title": "宝塔新用户首次安装，可免费领取一年期商用 SSL 证书",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1259765",
+    "claim_url": "https://www.v2ex.com/t/1259765",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "proxy001-5-500gb-e6c35c4e3b",
+    "title": "黑五限时｜Proxy001 住宅代理最高 5 折起，流量再赠最高 500GB",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1259764",
+    "claim_url": "https://www.v2ex.com/t/1259764",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-demonheart-341e5f5265",
+    "title": "[itch.io] Demonheart（限免）",
+    "category": "games",
+    "source_url": "https://rollingcrown.itch.io/demonheart",
+    "claim_url": "https://rollingcrown.itch.io/demonheart",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Demonheart",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-redo-56a042d273",
+    "title": "[itch.io] Redo（限免）",
+    "category": "games",
+    "source_url": "https://redo99.itch.io/redo",
+    "claim_url": "https://redo99.itch.io/redo",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Redo",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-swaggerfall-18184e8461",
+    "title": "[itch.io] Swaggerfall（限免）",
+    "category": "games",
+    "source_url": "https://holonaut64.itch.io/swaggerfall",
+    "claim_url": "https://holonaut64.itch.io/swaggerfall",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Swaggerfall",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-bamm-1ef4f5b808",
+    "title": "[itch.io] Bamm（限免）",
+    "category": "games",
+    "source_url": "https://bukmand.itch.io/bamm",
+    "claim_url": "https://bukmand.itch.io/bamm",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Bamm",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-amap-473c5593b8",
+    "title": "[itch.io] Amap（限免）",
+    "category": "games",
+    "source_url": "https://kaimakigames.itch.io/amap",
+    "claim_url": "https://kaimakigames.itch.io/amap",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Amap",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-family-secrets-1-empt-db333b3921",
+    "title": "[itch.io] Family Secrets 1 Empty Plate（限免）",
+    "category": "games",
+    "source_url": "https://badcat-games.itch.io/family-secrets-1-empty-plate",
+    "claim_url": "https://badcat-games.itch.io/family-secrets-1-empty-plate",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Family Secrets 1 Empty Plate",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-demonheart-hunters-fd7a28f2b8",
+    "title": "[itch.io] Demonheart Hunters（限免）",
+    "category": "games",
+    "source_url": "https://rollingcrown.itch.io/demonheart-hunters",
+    "claim_url": "https://rollingcrown.itch.io/demonheart-hunters",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Demonheart Hunters",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-iso2004-chapter1-b7a233ef02",
+    "title": "[itch.io] Iso2004 Chapter1（限免）",
+    "category": "games",
+    "source_url": "https://koniipinka.itch.io/iso2004-chapter1",
+    "claim_url": "https://koniipinka.itch.io/iso2004-chapter1",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Iso2004 Chapter1",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "status": "ended"
   }
 ]
