@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T02:53:44.331207+08:00",
+  "generated_at": "2026-12-07T16:40:22.696176+08:00",
   "today": "2026-12-07",
   "repository": "raydeng3099-ux/wool-gathering",
-  "total": 146,
+  "total": 148,
   "by_category": {
     "ai": {
       "total": 44,
@@ -17,8 +17,8 @@
       "ended": 0
     },
     "drive": {
-      "total": 13,
-      "active": 13,
+      "total": 15,
+      "active": 15,
       "upcoming": 0,
       "ended": 0
     },
